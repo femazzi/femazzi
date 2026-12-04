@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="320px" />
+  <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="320px" alt="Computer illustration" />
 </div>
 
 <div align="center">
@@ -16,11 +16,30 @@
 
 ## 🚀 About Me
 
-I'm a Software Developer focused on building real-world applications and solving practical problems through code.
+I study Systems Analysis and Development at SENAI São Carlos. I focus on backend development with Java, Spring Boot, and Python, and I enjoy connecting APIs, databases, and web interfaces.
 
-Currently studying **Systems Analysis and Development at SENAI São Paulo**, I combine technical foundations with hands-on experience in web, backend, and embedded projects.
+I share my coursework and class projects on my [academic GitHub profile](https://github.com/felipemazzi-netizen).
 
-I have experience with **full-stack development**, **REST APIs**, **relational databases**, and **real-time systems integration**. My current focus is growing as a **backend-oriented engineer**, improving my skills in Java, software architecture, and scalable systems.
+---
+
+## 📌 Featured Projects
+
+### ⚙️ [MetalTech 4.0](https://github.com/felipemazzi-netizen/MetalTech-AtvInt)
+
+A team project at SENAI that uses IO-Link sensors to track metal and non-metal parts on a training conveyor. I focused on the Spring Boot backend, MySQL persistence, and Docker setup, and helped connect the API to the React dashboard. [Try the demo with simulated data](https://felipemazzi-netizen.github.io/MetalTech-AtvInt/).
+
+### 🖥️ [SIGEP Platform](https://github.com/femazzi/sigep-prf)
+
+A web app for looking up personnel records and estimating service time and retirement dates. It connects a Tailwind CSS interface to a Node.js REST API.
+
+### 💸 [FinFlow](https://github.com/femazzi/finflow)
+
+A personal finance app with a React and TypeScript frontend and a Spring Boot API. I worked on transaction management and connected the interface to the backend.
+
+### More Projects
+
+- [ESP32 Conveyor System](https://github.com/femazzi/controle-esteira) · Embedded conveyor control and monitoring with a web interface.
+- [Quadratic Function Visualizer](https://github.com/femazzi/projeto-funcoes) · Interactive graphing tool for quadratic functions.
 
 ---
 
@@ -51,12 +70,14 @@ I have experience with **full-stack development**, **REST APIs**, **relational d
   <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
 </div>
 
 ### **Tools & Platforms**
 <div align="center">
   <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=F05032" />
   <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
   <img src="https://img.shields.io/badge/PlatformIO-FF6600?style=for-the-badge&logo=platformio&logoColor=white" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
@@ -67,28 +88,9 @@ I have experience with **full-stack development**, **REST APIs**, **relational d
 
 ---
 
-## 📌 Featured Projects
-
-### 💸 FinFlow
-Full-stack financial application focused on data handling, API integration, and scalable architecture.
-
-### 🖥️ SIGEP Platform
-Web platform with dynamic UI, REST API integration, and modern frontend practices.
-
-### ⚙️ ESP32 Conveyor System
-Real-time embedded system integrated with a web interface for industrial control and monitoring.
-
-### 📈 Quadratic Function Visualizer
-Interactive application for mathematical visualization, dynamic rendering, and input validation.
-
----
-
 ## 🌱 Currently Learning
 
-- Spring Boot  
-- Backend Architecture  
-- Scalable Systems Design  
-- Software Testing Fundamentals  
+I'm deepening my understanding of backend architecture and automated testing in Spring Boot.
 
 ---
 
@@ -96,13 +98,10 @@ Interactive application for mathematical visualization, dynamic rendering, and i
 
 <div align="center">
   <a href="mailto:felipe.mazzi@hotmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/felipe-mazzi-54b250305">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/femazzi">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
@@ -120,5 +119,5 @@ Interactive application for mathematical visualization, dynamic rendering, and i
 ---
 
 <div align="center">
-  <img src="https://github.com/femazzi/femazzi/blob/output/github-snake-dark.svg" />
+  <img src="https://github.com/femazzi/femazzi/blob/output/github-snake-dark.svg" alt="Animated contribution graph" />
 </div>
